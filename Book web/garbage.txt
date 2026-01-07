@@ -1,0 +1,83 @@
+<!-- Books Section -->
+    <section class="py-16 container mx-auto px-6">
+      <div
+        class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8"
+      >
+        <!-- Book Card 1 -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <img
+            src="./abundance-679x1024.jpg"
+            alt="Abundance"
+            class="w-full h-72 object-cover mb-4 rounded-md"
+            loading="lazy"
+          />
+          <h3 class="text-xl text-blue-500 font-semibold mb-2">Abundance</h3>
+          <p class="text-blue-600 mb-4">₦3,500</p>
+          <button
+            class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-800 add-to-cart"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Book Card 2 -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <img
+            src="./motivatemind.jpg"
+            alt="Motivate Your Mind"
+            class="w-full h-72 object-cover mb-4 rounded-md"
+            loading="lazy"
+          />
+          <h3 class="text-xl text-blue-500 font-semibold mb-2">
+            Motivate Your Mind
+          </h3>
+          <p class="text-blue-600 mb-4">₦2,800</p>
+          <button
+            class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-800 add-to-cart"
+          >
+            Add to Cart
+          </button>
+        </div>
+
+        <!-- Book Card 3 -->
+        <div class="bg-white p-6 rounded-lg shadow-md">
+          <img
+            src="./campusgrowth.jpg"
+            alt="Campus Hustle & Growth"
+            class="w-full h-72 object-cover mb-4 rounded-md"
+            loading="lazy"
+          />
+          <h3 class="text-xl text-blue-500 font-semibold mb-2">
+            Campus Hustle & Growth
+          </h3>
+          <p class="text-blue-600 mb-4">₦4,000</p>
+          <button
+            class="bg-blue-700 text-white px-4 py-2 rounded hover:bg-blue-800 add-to-cart"
+          >
+            Add to Cart
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-700 text-white text-center py-6 mt-12">
+      <p>© 2025 IMPULSAR Bookstore. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JS (for cart or auth redirect) -->
+    <script>
+      // Simple access check (redirect if not logged in)
+      const userLoggedIn = localStorage.getItem("userLoggedIn");
+      if (!userLoggedIn) {
+        window.location.href = "login.html";
+      }
+
+      // Cart button handler
+      const buttons = document.querySelectorAll(".add-to-cart");
+      buttons.forEach((button) => {
+        button.addEventListener("click", () => {
+          alert("Book added to cart!");
+        });
+      });
+    </script>
